@@ -1,0 +1,10 @@
+pandas
+pydantic
+python-dotenv
+pypdf
+langgraph
+chromadb>=1.0
+sentence-transformers
+langchain-anthropic
+langchain-openai
+streamlit>=1.50

@@ -1,0 +1,11 @@
+WARRANTY CLAIM
+Claim ID: N2004
+Claim Date: 2026-12-01
+Vehicle Sale Date: 2025-06-15
+Vehicle Model: Metro
+Model Year: 2025
+VIN: MA1TESTNEW0000004
+Mileage: 9,000
+Part Number: ZZ-9999
+Customer Complaint: Sunroof glass rattles over bumps
+Technician Finding: Loose sunroof guide rail

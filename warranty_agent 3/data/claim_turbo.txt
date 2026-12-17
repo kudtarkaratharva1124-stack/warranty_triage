@@ -1,0 +1,12 @@
+WARRANTY CLAIM
+Claim ID: N2001
+Claim Date: 2026-12-01
+Vehicle Sale Date: 2025-03-10
+Vehicle Model: Falcon
+Model Year: 2025
+VIN: MA1TESTNEW0000001
+Mileage: 32,500
+Part Number: TC-4471
+Customer Complaint: Loss of power and whistling noise from turbo
+Technician Finding: Excessive turbo shaft play and oil traces
+DTC: P0299

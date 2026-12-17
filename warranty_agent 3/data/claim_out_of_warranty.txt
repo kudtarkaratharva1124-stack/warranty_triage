@@ -1,0 +1,12 @@
+WARRANTY CLAIM
+Claim ID: N2003
+Claim Date: 2026-12-01
+Vehicle Sale Date: 2021-01-20
+Vehicle Model: Metro
+Model Year: 2021
+VIN: MA1TESTNEW0000003
+Mileage: 134,000
+Part Number: AC-7730
+Customer Complaint: AC not cooling and clicking noise
+Technician Finding: Compressor clutch not engaging
+DTC: B1421

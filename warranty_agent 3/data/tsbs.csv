@@ -1,0 +1,5 @@
+tsb_id,title,models,part_number,symptoms,dtc_codes,root_cause,action
+TSB-017,Turbocharger shaft wear causing power loss,Falcon;Ranger X,TC-4471,Loss of power and whistling noise from turbo,P0299,Turbocharger shaft wear,Inspect shaft play and replace turbocharger if beyond limit
+TSB-022,Brake booster vacuum leak,Metro;Falcon,BB-2210,Hard brake pedal,C1256,Brake booster diaphragm failure,Test vacuum and replace booster
+TSB-031,AC compressor clutch not engaging,Metro,AC-7730,"AC not cooling, clicking noise",B1421,AC compressor clutch failure,Check clutch coil and replace clutch
+TSB-040,Head unit freezing,Metro;Ranger X,IN-5100,Screen freezes and restarts,U0184,Infotainment software fault,Update head unit software

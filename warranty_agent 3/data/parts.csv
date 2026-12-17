@@ -1,0 +1,7 @@
+part_number,part_name,component_category,supplier,unit_cost_inr,warranty_months,warranty_km
+TC-4471,Turbocharger assembly,Turbocharging,Supplier A,62000,36,100000
+BB-2210,Brake booster,Braking,Supplier B,18000,36,100000
+AC-7730,AC compressor,HVAC,Supplier C,14000,36,100000
+IN-5100,Infotainment unit,Infotainment,Supplier D,9000,24,60000
+WP-3305,Water pump,Cooling,Supplier E,6500,36,100000
+AL-6620,Alternator,Electrical,Supplier F,11000,36,100000
